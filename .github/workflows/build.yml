@@ -32,4 +32,3 @@ jobs:
         with:
           name: garlands-debug-apk
           path: garlands_app/app/build/outputs/apk/debug/app-debug.apk
-
